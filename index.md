@@ -5,3 +5,9 @@ Indonesian peatlands play an important role in regulating the global carbon cycl
 Anticipating fire activity before it occurs is therefore important for improving preparedness and supporting early warning systems. Subseasonal forecasting, which focuses on predicting conditions several weeks ahead, offers an opportunity to extend the lead time available for fire management and response. However, predicting fire activity at these timescales remains challenging because it depends on interactions between atmospheric conditions, land-surface processes, and vegetation characteristics.
 
 This study explores the use of deep learning to investigate subseasonal wildfire prediction in Indonesian peatlands. Using a U-Net architecture and climate-related predictors, we examine whether spatial patterns in environmental conditions can help anticipate variations in fire activity.
+
+The fire target was transformed using:
+
+$$
+y' = \log\left(1 + \frac{y}{0.01}\right)
+$$
