@@ -9,14 +9,8 @@ This study explores the use of deep learning to investigate subseasonal wildfire
 The fire target was transformed using:
 
 ```{math}
-
-with:
-
-````markdown
-```{math}
 :label: eq-log-transform
-
-y' = \log\left(1 + \frac{y}{0.01}\right)
-
 y' = \log\left(1 + \frac{y}{0.01}\right)
 ```
+
+
