@@ -6,11 +6,11 @@ Anticipating fire activity before it occurs is therefore important for improving
 
 This study explores the use of deep learning to investigate subseasonal wildfire prediction in Indonesian peatlands. Using a U-Net architecture and climate-related predictors, we examine whether spatial patterns in environmental conditions can help anticipate variations in fire activity.
 
+
 The fire target was transformed using:
 
-```{math}
-:label: eq-log-transform
+$$
 y' = \log\left(1 + \frac{y}{0.01}\right)
-```
+$$
 
 
