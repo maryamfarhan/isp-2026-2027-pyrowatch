@@ -6,14 +6,14 @@ project:
   # An id unique in the journal.
   # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
   id: isp-2026-2027-pyrowatch
-  title: CHANGE-ME (your paper title)
+  title: "PyroWatch: Predicting Peatland Fire Danger in Indonesia"
   github: https://github.com/impact-scholars/isp-2026-2027-pyrowatch
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+  authors:
+  - name:
+      given: Maryam
+      family: Farhan
+      orcid: https://orcid.org/0009-0009-3535-7505
   #     affiliations:
   #       - Your Institution
   #     email: you@example.org
@@ -21,9 +21,13 @@ project:
   #     roles:
   #       - conceptualization
   #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
+  keywords:
+    - Wildfire prediction
+    - Peatland fires
+    - Machine learning
+    - U-Net
+    - Subseasonal forecasting
+    - Indonesia
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
