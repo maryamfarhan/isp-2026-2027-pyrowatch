@@ -10,9 +10,9 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-pyrowatch
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   authors:
-  - name:
-      given: Maryam
-      family: Farhan
+    - name:
+        given: Maryam
+        family: Farhan
       orcid: https://orcid.org/0009-0009-3535-7505
   #     affiliations:
   #       - Your Institution
